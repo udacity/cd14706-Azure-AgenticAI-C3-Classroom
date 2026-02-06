@@ -2,7 +2,7 @@
 # Core dependencies
 python-dotenv==1.0.0
 pydantic==2.5.0
-semantic-kernel==0.3.0
+semantic-kernel==1.39.3
 
 # Azure AI Agents with Bing Search grounding
 azure-ai-projects==1.0.0
